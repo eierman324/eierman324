@@ -20,7 +20,7 @@
     { "repo": "eierman324/anidl-renamer", "group": "anime", "tech": "Userscript" },
     { "repo": "eierman324/horimiya-manga-order", "group": "anime" },
 
-    { "repo": "eierman324/Muzic", "group": "music", "homepage": "https://muzic.eierman.cc" },
+    { "repo": "eierman324/Muzic", "group": "music" },
     { "repo": "eierman324/fakecrime-music-import", "group": "music", "tech": "Userscript" },
     { "repo": "eierman324/RecordPlayer", "group": "music" },
 
