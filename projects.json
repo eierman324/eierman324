@@ -20,9 +20,9 @@
     { "repo": "eierman324/anidl-renamer", "group": "anime", "tech": "Userscript" },
     { "repo": "eierman324/horimiya-manga-order", "group": "anime" },
 
+    { "repo": "eierman324/Muzic", "group": "music", "homepage": "https://muzic.eierman.cc" },
     { "repo": "eierman324/fakecrime-music-import", "group": "music", "tech": "Userscript" },
     { "repo": "eierman324/RecordPlayer", "group": "music" },
-    { "repo": "eierman324/Muzic", "group": "music", "description": "Private, ad-free YouTube Music player running as a Cloudflare Worker.", "homepage": "https://muzic.eierman.cc" },
 
     { "repo": "eierman324/DomainGate", "group": "games" },
     { "repo": "mspaint-cc/translations", "group": "games" },
